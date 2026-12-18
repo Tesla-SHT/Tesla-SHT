@@ -25,7 +25,7 @@
 
 - **[DexWeave: Learning Dexterous Humanoid Loco-Manipulation from Human Demonstrations](https://dexweave.github.io/)**<br>
   Naichuan Sun*, <strong>Haotian Shen</strong>*, Yizhang Zhang, Luying Feng, Haoze Wang, Yuanbo Xiangli, Yaochu Jin, Peidong Liu&dagger;<br>
-  arXiv preprint, 2026 · [Paper](https://arxiv.org/abs/2609.34724) · [Code](https://github.com/WU-CVGL/DexWeave)
+  ICLR 2027 · [Paper](https://arxiv.org/abs/2609.34724) · [Code](https://github.com/WU-CVGL/DexWeave)
 
 - **Event3R: Asynchronous-to-Global 3D Reconstruction from Event Camera via Spatial-Temporal Feature Aggregation**  
   Jian Huang*, <strong>Haotian Shen</strong>*, Xinhao Lou, Chengrui Dong, Wenpu Li, Peidong Liu&dagger;  
